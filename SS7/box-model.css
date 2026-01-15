@@ -1,0 +1,36 @@
+/*Reset CSS*/
+* {
+    margin: 0; 
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 400px;
+    height: 300px;
+    background-color: red;
+    /* margin-top: 20px;
+    margin-right: 30px;
+    margin-bottom: 40px;
+    margin-left: 50px; */
+        margin: 20px 30px 40px 50px;
+        /* trên dưới trái phải, 4 phần tử thì theo chiều kim đồng hồ */
+    /* border-width: 5px;
+    border-color: blue;
+    border-style: solid;*/
+    border: 5px solid blue;
+    padding: 20px 30px 40px 50px;
+} 
+
+.heading {
+color: #fff;
+}
+.container-1 {
+    max-height: 400px;
+    max-width: 600px;
+    border: 2px solid blue;
+    overflow: auto;
+}
+
+.heading-1 {
+}
